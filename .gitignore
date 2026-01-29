@@ -1,0 +1,52 @@
+# 数据文件
+raw_hdf/
+result/
+snow_result/
+Snow_Data/
+
+# 压缩文件
+*.zip
+*.rar
+*.7z
+
+# 临时文件
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# 日志文件
+*.log
+
+# 配置文件
+*.prm
+
+# 输出文件
+*.tif
+*.aux.xml
+
+# 矢量数据文件
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.sbn
+*.sbx
+
+# Python文件
+__pycache__/
+*.pyc
+
+# IDE文件
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 测试文件
+test_output.tif
